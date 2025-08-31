@@ -1,0 +1,11 @@
+Cluster,Cluster_Type,Description,Size,Percentage,Avg_Age,Avg_Income,Avg_Spending,Est_Total_Value,Pricing_Strategy
+0,⚖️ Moderate Customers,Balanced income and spending,26,13.0%,58.8,$48.7k,39.8,"$50,445",Competitive pricing with occasional promotions
+1,⚖️ Moderate Customers,Balanced income and spending,24,12.0%,25.2,$41.2k,60.9,"$60,308",Competitive pricing with occasional promotions
+2,🏦 Budget-Conscious,"Low income, low spending habits",14,7.0%,41.2,$26.1k,20.1,"$7,352",Aggressive pricing and frequent promotions
+3,💎 Premium Customers,"High income, high spending power",21,10.5%,32.2,$86.0k,81.7,"$147,572",Premium pricing with value-added services
+4,⚖️ Moderate Customers,Balanced income and spending,26,13.0%,54.2,$54.2k,49.0,"$69,036",Competitive pricing with occasional promotions
+5,💰 Affluent Conservatives,"High income, low spending habits",19,9.5%,38.5,$85.9k,14.2,"$23,192",Competitive pricing with clear value demonstration
+6,⚖️ Moderate Customers,Balanced income and spending,25,12.5%,28.0,$57.4k,47.1,"$67,570",Competitive pricing with occasional promotions
+7,💎 Premium Customers,"High income, high spending power",18,9.0%,33.3,$87.1k,82.7,"$129,621",Premium pricing with value-added services
+8,🛍️ Spendthrift Enthusiasts,"Low income, high spending habits",13,6.5%,25.5,$25.7k,80.5,"$26,900",Flexible payment options and attractive financing
+9,💰 Affluent Conservatives,"High income, low spending habits",14,7.0%,43.8,$93.3k,20.6,"$26,960",Competitive pricing with clear value demonstration
